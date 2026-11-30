@@ -1,4 +1,4 @@
-"""Revision checks requested after the first full draft.
+"""Coverage, attrition, recovery-interval, and sensitivity checks.
 
 These analyses do not replace the locked primary matched contrast. They separate
 record span from valid observations, describe who drops out of the match, correct

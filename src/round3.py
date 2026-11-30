@@ -476,8 +476,9 @@ def joint_soil(events: pd.DataFrame, cfg: dict) -> dict:
     frame["crop_soil"] = frame["crop_frac"] * frame["ante"]
     frame["W_crop_soil"] = frame["W"] * frame["crop_soil"]
     columns = [*_base_columns(), "crop_frac", "ante", "W_crop_frac", "W_soil", "crop_soil", "W_crop_soil"]
-    model = bootstrap_within(frame, "B7", columns, int(cfg["bootstrap"]["n_site"]), int(cfg["seed"]) + 541)
-    return _pack(model, ["crop_frac", "ante", "W_crop_frac", "W_soil", "crop_soil", "W_crop_soil"])
+    seed = int(cfg["seed"]) + 541
+    model = bootstrap_within(frame, "B7", columns, int(cfg["bootstrap"]["n_site"]), seed)
+    return {**_pack(model, ["crop_frac", "ante", "W_crop_frac", "W_soil", "crop_soil", "W_crop_soil"]), "seed": seed}
 
 
 def inclusive_catalog() -> dict:

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived tables, please cite this repository."
+type: software
+title: "River oxygen responses to drought-to-flood transitions: analysis code and derived data"
+authors:
+  - family-names: "Hasan"
+    given-names: "Umut"
+    affiliation: "Yili Normal University"
+version: "v1.0-submission"
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/Umutrs16/river-oxygen-drought-flood"
+keywords:
+  - dissolved oxygen
+  - drought-to-flood transitions
+  - hydrological memory
+  - land use
+  - river water quality

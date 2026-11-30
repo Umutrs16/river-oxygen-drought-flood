@@ -12,3 +12,4 @@ xgboost>=2.0
 torch>=2.2
 lifelines>=0.29
 earthengine-api>=1.4
+pytest>=8

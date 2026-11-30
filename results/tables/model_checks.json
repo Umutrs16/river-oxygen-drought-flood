@@ -1,0 +1,92 @@
+{
+  "ablation": {
+    "method": "XGBoost refit with the memory inputs removed from training, validation, and test matrices",
+    "removed_columns": "low-flow fraction, days since low flow, and 7- and 30-day discharge means, in both the dynamic and event blocks",
+    "depth": 6,
+    "full_validation_mae": 0.4599815905094147,
+    "reduced_validation_mae": 0.462719202041626,
+    "full_test_mae": 0.4915012717247009,
+    "reduced_test_mae": 0.49846214056015015,
+    "full_event": {
+      "n_events": 767,
+      "b7_mae": 1.66815297701135,
+      "min_do_mae": 0.47743257586850335,
+      "b7_mae_DtF": 1.4624216962106449,
+      "n_DtF": 194,
+      "b7_mae_control": 1.737807197736196,
+      "n_control": 573
+    },
+    "reduced_event": {
+      "n_events": 767,
+      "b7_mae": 1.6660497309914466,
+      "min_do_mae": 0.47568906427906266,
+      "b7_mae_DtF": 1.4690196843491385,
+      "n_DtF": 194,
+      "b7_mae_control": 1.7327579841303782,
+      "n_control": 573
+    }
+  },
+  "paired_event_errors": {
+    "b7_all": {
+      "estimate": 0.018803767484978244,
+      "ci_low": -0.20236207345562693,
+      "ci_high": 0.244159602116263,
+      "n_events": 767,
+      "n_stations": 93,
+      "interval": "station-cluster bootstrap"
+    },
+    "b7_dtf": {
+      "estimate": 0.03225427730796263,
+      "ci_low": -0.3393158523173039,
+      "ci_high": 0.3775275628382878,
+      "n_events": 194,
+      "n_stations": 58,
+      "interval": "station-cluster bootstrap"
+    },
+    "minimum": {
+      "estimate": -0.022930241392675247,
+      "ci_low": -0.06529771485588508,
+      "ci_high": 0.016107873674615136,
+      "n_events": 767,
+      "n_stations": 93,
+      "interval": "station-cluster bootstrap"
+    }
+  },
+  "classification": {
+    "n_rows": 132988,
+    "n_stations": 122,
+    "test_prevalence": 0.034679820735705476,
+    "train_prevalence": 0.028230859588447205,
+    "threshold": 0.5,
+    "climatology_rule": "share of training-year days below 5 mg/L within 15 calendar days at the station; pooled across stations where fewer than 10 training days were available",
+    "models": {
+      "climatology": {
+        "pr_auc": 0.8327876039451166,
+        "brier": 0.011947842636994983,
+        "brier_skill_vs_climatology": null,
+        "recall_at_0_5": 0.7705984388551604,
+        "precision_at_0_5": 0.8127143837182712,
+        "mean_probability": 0.03999216205022996,
+        "expected_calibration_error": 0.006300378872830566
+      },
+      "xgboost_classifier": {
+        "pr_auc": 0.8598316220327983,
+        "brier": 0.009912889450788498,
+        "brier_skill_vs_climatology": 0.1703197177962078,
+        "recall_at_0_5": 0.7729835212489159,
+        "precision_at_0_5": 0.8567652006729152,
+        "mean_probability": 0.03608161583542824,
+        "expected_calibration_error": 0.0032931394471599953
+      },
+      "eos_net": {
+        "pr_auc": 0.8091533837902036,
+        "brier": 0.029252639040350914,
+        "brier_skill_vs_climatology": -1.4483615937302203,
+        "recall_at_0_5": 0.8620988725065047,
+        "precision_at_0_5": 0.4654647623507375,
+        "mean_probability": 0.07632014900445938,
+        "expected_calibration_error": 0.041640329109891114
+      }
+    }
+  }
+}

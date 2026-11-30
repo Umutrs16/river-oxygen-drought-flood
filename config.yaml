@@ -1,9 +1,9 @@
-# Locked analysis plan for the Journal of Hydrology special-issue study.
+# Locked analysis plan.
 # Thresholds below were fixed from the research protocol before outcome analysis.
 # Do not retune them after inspecting dissolved-oxygen effects.
 
 project_name: hydro_whiplash
-gee_project: hallowed-chain-458005-g9
+gee_project: your-earth-engine-project
 seed: 42
 
 study_area:
