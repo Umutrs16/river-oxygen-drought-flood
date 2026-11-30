@@ -6,3 +6,4 @@ credentials*
 data/raw/
 results/logs/
 *.docx
+results/tables/final_results.committed.json

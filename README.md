@@ -37,10 +37,12 @@ Run from the repository root:
 pip install -r requirements-lock.txt
 python src/restore_split_tables.py
 python -m pytest tests
+python src/compare_results.py --save
 python src/final_results.py
+python src/compare_results.py
 ```
 
-`final_results.py` recomputes every reported estimate from the derived tables with the seeds in `config.yaml` and rewrites `results/tables/final_results.json` and `final_results.csv`; with the versions in `requirements-lock.txt` the rewritten files are identical to the committed ones. The run takes about 7 minutes on a laptop CPU. When `data/raw/usgs/iv_window` is absent, the hourly metrics are read from `results/tables/hourly_pair_metrics.csv` instead of being rebuilt from the instantaneous files.
+`final_results.py` recomputes every reported estimate from the derived tables with the seeds in `config.yaml` and rewrites `results/tables/final_results.json` and `final_results.csv`; `compare_results.py` compares the rerun with the committed values. In a clean environment built from `requirements-lock.txt` on the release archive, all 980 values agreed with the committed ones to within 3 × 10⁻¹³ and none changed at three decimals. The remaining differences come from the linear-algebra library: the committed run used Intel MKL through Anaconda, whereas the PyPI wheels use OpenBLAS. The run takes about 7 minutes on a laptop CPU. When `data/raw/usgs/iv_window` is absent, the hourly metrics are read from `results/tables/hourly_pair_metrics.csv` instead of being rebuilt from the instantaneous files.
 
 `requirements.txt` lists minimum versions; `requirements-lock.txt` lists the versions used for the reported results.
 
