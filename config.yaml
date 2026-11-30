@@ -1,0 +1,129 @@
+# Locked analysis plan for the Journal of Hydrology special-issue study.
+# Thresholds below were fixed from the research protocol before outcome analysis.
+# Do not retune them after inspecting dissolved-oxygen effects.
+
+project_name: hydro_whiplash
+gee_project: hallowed-chain-458005-g9
+seed: 42
+
+study_area:
+  bbox: [-125.0, 24.5, -66.5, 49.5]  # lon_min, lat_min, lon_max, lat_max
+  exclude_name_regex: "(?i)tidal|estuary|oceanfront|salt marsh"
+
+periods:
+  q_download_start: "1981-10-01"
+  q_download_end: "2026-01-31"
+  wq_download_start: "1990-01-01"
+  wq_download_end: "2026-01-31"
+  baseline_start: "1981-10-01"   # water year 1982 start
+  baseline_end: "2009-09-30"     # water year 2009 end
+  reference_start: "2010-01-01"
+  reference_end: "2019-12-31"
+  event_start: "2010-01-01"
+  event_end: "2025-12-25"        # 7-day window ends on or before 2025-12-31
+  climate_start: "2009-10-01"
+  climate_end: "2025-12-31"
+
+screening:
+  # Nominal period-of-record screen only. Not based on oxygen outcomes.
+  min_q_begin: "1991-10-01"
+  min_q_end: "2015-09-30"
+  min_overlap_years: 8.0
+  max_sites_per_huc2: 500
+  max_sites: 5000
+  require_temperature: true
+
+baseline:
+  min_water_years: 10
+  min_year_coverage: 0.90
+  doy_window: 15
+  min_quantile_points: 50
+
+events:
+  q_low: 0.20
+  q_merge: 0.80
+  q_high: 0.95
+  low_min_days: 7
+  high_min_days: 1
+  merge_gap_days: 2
+  antecedent_days: 90
+  whiplash_gap_max: 30
+  buffer_gap_max: 90
+  complex_within_days: 14
+
+outcomes:
+  b7_days: 7
+  b7_require_complete: true
+  recovery_max_day: 14
+  recovery_streak: 3
+  recovery_fraction: 0.90
+  hypoxia_mgl: 2.0
+  stress_mgl: 5.0
+  do_plausible_max: 30.0
+  tw_min: -1.0
+  tw_max: 35.0
+  stuck_run_days: 14
+  reference_min_days: 15
+
+matching:
+  doy_window: 30
+  covariates: [q_peak_pct, flood_days, tw_event]
+  caliper_logit_sd: 0.20
+  replacement: true
+  ratio: 1
+
+bootstrap:
+  n_site: 1000
+  n_permutation: 500
+  cluster: site
+
+models:
+  seq_len: 90
+  short_len: 14
+  train_years: [2010, 2019]
+  val_years: [2020, 2021]
+  test_years: [2022, 2025]
+  hidden: 64
+  dropout: 0.1
+  lr: 0.001
+  weight_decay: 0.0001
+  batch_size: 256
+  max_epochs: 30
+  patience: 8
+  lambda_min: 1.0
+  lambda_event: 0.5
+  lambda_bce: 0.2
+  event_day_weight: 3.0
+  seeds: [42, 43, 44]
+  spatial_seed: 42
+  huc2_folds:
+    1: ["01", "02", "04"]
+    2: ["03", "06", "08"]
+    3: ["05", "07", "09", "10"]
+    4: ["11", "12", "13"]
+    5: ["14", "15", "16", "17", "18"]
+
+gee:
+  daymet: NASA/ORNL/DAYMET_V4
+  daymet_bands: [prcp, tmin, tmax, srad, dayl, swe, vp]
+  nlcd_epochs:
+    - {year: 2001, id: "USGS/NLCD_RELEASES/2019_REL/NLCD/2001"}
+    - {year: 2004, id: "USGS/NLCD_RELEASES/2019_REL/NLCD/2004"}
+    - {year: 2006, id: "USGS/NLCD_RELEASES/2019_REL/NLCD/2006"}
+    - {year: 2008, id: "USGS/NLCD_RELEASES/2019_REL/NLCD/2008"}
+    - {year: 2011, id: "USGS/NLCD_RELEASES/2019_REL/NLCD/2011"}
+    - {year: 2013, id: "USGS/NLCD_RELEASES/2019_REL/NLCD/2013"}
+    - {year: 2016, id: "USGS/NLCD_RELEASES/2019_REL/NLCD/2016"}
+    - {year: 2019, id: "USGS/NLCD_RELEASES/2019_REL/NLCD/2019"}
+    - {year: 2021, id: "USGS/NLCD_RELEASES/2021_REL/NLCD/2021"}
+  daymet_scale: 1000
+  nlcd_scale: 30
+  tile_scale: 4
+  basins_per_batch: 25
+  era5: ECMWF/ERA5_LAND/DAILY_AGGR
+  era5_band: volumetric_soil_water_layer_1
+
+units:
+  cfs_to_m3s: 0.028316846592
+  sqmi_to_km2: 2.589988110336
+  ft_to_m: 0.3048

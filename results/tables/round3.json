@@ -1,0 +1,459 @@
+{
+  "land_cover": {
+    "historical_interaction": {
+      "n": 3370,
+      "n_sites": 102,
+      "terms": {
+        "W_crop_frac": {
+          "coefficient": 3.5011725245352516,
+          "ci_low": 1.3719417295069005,
+          "ci_high": 5.687259953535462
+        },
+        "W_imperv_frac": {
+          "coefficient": 1.1622985467189146,
+          "ci_low": -2.0699691739623423,
+          "ci_high": 5.00684726409225
+        }
+      }
+    },
+    "with_main_effects": {
+      "n": 3370,
+      "n_sites": 102,
+      "terms": {
+        "crop_frac": {
+          "coefficient": -12.290759807595974,
+          "ci_low": -157.17603454833355,
+          "ci_high": 79.14478431575147
+        },
+        "imperv_frac": {
+          "coefficient": 7.709149366693539,
+          "ci_low": -47.25926445429578,
+          "ci_high": 88.49916296092235
+        },
+        "W_crop_frac": {
+          "coefficient": 3.5306253565313668,
+          "ci_low": 1.5519268015651575,
+          "ci_high": 5.648865264147008
+        },
+        "W_imperv_frac": {
+          "coefficient": 1.1795399605958081,
+          "ci_low": -2.3548938712615253,
+          "ci_high": 5.524956400403572
+        }
+      }
+    },
+    "fixed_2011_fraction": {
+      "n": 3370,
+      "n_sites": 102,
+      "terms": {
+        "W_crop_2011": {
+          "coefficient": 3.516855975049283,
+          "ci_low": 1.4684122832001243,
+          "ci_high": 5.662117788928984
+        },
+        "W_imperv_2011": {
+          "coefficient": 1.0542430129847873,
+          "ci_low": -2.9921070285042903,
+          "ci_high": 5.446754228000131
+        }
+      }
+    },
+    "fixed_year_note": "The 2011 fraction is constant within a station, so its main effect is absorbed by the station term. The interaction remains.",
+    "curve": {
+      "estimated": true,
+      "n": 3370,
+      "n_sites": 102,
+      "grid_min": 0.0,
+      "grid_max": 0.4813099612493098
+    }
+  },
+  "windows": {
+    "by_window": {
+      "E1_pre3_flood7": {
+        "pre": {
+          "estimate": -0.20132743362831865,
+          "ci_low": -0.3209965277135048,
+          "ci_high": -0.08854445956375376,
+          "n_pairs": 565,
+          "n_sites": 96
+        },
+        "flood": {
+          "estimate": -0.09374209860935523,
+          "ci_low": -0.2017379001568338,
+          "ci_high": 0.004833664528537895,
+          "n_pairs": 565,
+          "n_sites": 96
+        },
+        "increment": {
+          "estimate": 0.10758533501896339,
+          "ci_low": 0.013831115649819497,
+          "ci_high": 0.1910274450680691,
+          "n_pairs": 565,
+          "n_sites": 96
+        },
+        "increment_without_complex": {
+          "estimate": 0.13770314808500964,
+          "ci_low": 0.046553400489899074,
+          "ci_high": 0.22993340230491163,
+          "n_pairs": 419,
+          "n_sites": 91
+        }
+      },
+      "E2_pre7_flood7": {
+        "pre": {
+          "estimate": -0.1634243307712696,
+          "ci_low": -0.2821297542712932,
+          "ci_high": -0.045784294141276626,
+          "n_pairs": 539,
+          "n_sites": 93
+        },
+        "flood": {
+          "estimate": -0.08739729658097006,
+          "ci_low": -0.2020692626923543,
+          "ci_high": 0.020228245897066472,
+          "n_pairs": 539,
+          "n_sites": 93
+        },
+        "increment": {
+          "estimate": 0.07602703419029956,
+          "ci_low": -0.012256368885869458,
+          "ci_high": 0.1692137949481014,
+          "n_pairs": 539,
+          "n_sites": 93
+        },
+        "increment_without_complex": {
+          "estimate": 0.10439698492462314,
+          "ci_low": 0.00828185377936433,
+          "ci_high": 0.20005399631073856,
+          "n_pairs": 398,
+          "n_sites": 87
+        }
+      },
+      "E3_pre_early_flood7": {
+        "pre": {
+          "estimate": -0.1364430147058824,
+          "ci_low": -0.25501393370489883,
+          "ci_high": -0.01990679314565493,
+          "n_pairs": 544,
+          "n_sites": 95
+        },
+        "flood": {
+          "estimate": -0.09130777310924369,
+          "ci_low": -0.19782325637060216,
+          "ci_high": 0.01545884597858282,
+          "n_pairs": 544,
+          "n_sites": 95
+        },
+        "increment": {
+          "estimate": 0.045135241596638724,
+          "ci_low": -0.06064984576685463,
+          "ci_high": 0.14144467837320784,
+          "n_pairs": 544,
+          "n_sites": 95
+        },
+        "increment_without_complex": {
+          "estimate": 0.07152629708599864,
+          "ci_low": -0.04238195352914828,
+          "ci_high": 0.17460050549629227,
+          "n_pairs": 402,
+          "n_sites": 88
+        }
+      },
+      "E4_pre3_flood3": {
+        "pre": {
+          "estimate": -0.20132743362831865,
+          "ci_low": -0.3219150513151179,
+          "ci_high": -0.08236275353721638,
+          "n_pairs": 565,
+          "n_sites": 96
+        },
+        "flood": {
+          "estimate": -0.11056047197640116,
+          "ci_low": -0.2294065421132482,
+          "ci_high": -0.013196964829273688,
+          "n_pairs": 565,
+          "n_sites": 96
+        },
+        "increment": {
+          "estimate": 0.09076696165191747,
+          "ci_low": -0.011401828847480934,
+          "ci_high": 0.1783262442623573,
+          "n_pairs": 565,
+          "n_sites": 96
+        },
+        "increment_without_complex": {
+          "estimate": 0.11073985680190933,
+          "ci_low": 0.02179926808909694,
+          "ci_high": 0.2101807839269643,
+          "n_pairs": 419,
+          "n_sites": 91
+        }
+      },
+      "E5_pre3_flood14": {
+        "pre": {
+          "estimate": -0.15600000000000006,
+          "ci_low": -0.29365178736588976,
+          "ci_high": -0.014873423337201529,
+          "n_pairs": 475,
+          "n_sites": 91
+        },
+        "flood": {
+          "estimate": -0.05472932330827066,
+          "ci_low": -0.14201483963340147,
+          "ci_high": 0.03306559686960678,
+          "n_pairs": 475,
+          "n_sites": 91
+        },
+        "increment": {
+          "estimate": 0.10127067669172939,
+          "ci_low": 0.0031100348202897712,
+          "ci_high": 0.20036888524079075,
+          "n_pairs": 475,
+          "n_sites": 91
+        },
+        "increment_without_complex": {
+          "estimate": 0.14223180845371858,
+          "ci_low": 0.032352595899470996,
+          "ci_high": 0.25807365052621384,
+          "n_pairs": 356,
+          "n_sites": 86
+        }
+      },
+      "E1_huc4": {
+        "estimated": true,
+        "estimate": 0.10758533501896339,
+        "ci_low": -0.001384945112832942,
+        "ci_high": 0.20330151297556057,
+        "n_blocks": 43,
+        "n_pairs": 565,
+        "n_sites": 96
+      }
+    },
+    "common_sample_increment": {
+      "E1_pre3_flood7": {
+        "estimate": 0.08010989010989018,
+        "ci_low": -0.017204277136531672,
+        "ci_high": 0.1796955060724513,
+        "n_pairs": 455,
+        "n_sites": 87
+      },
+      "E2_pre7_flood7": {
+        "estimate": 0.04835164835164843,
+        "ci_low": -0.05289219692243698,
+        "ci_high": 0.13639699439572123,
+        "n_pairs": 455,
+        "n_sites": 87
+      },
+      "E3_pre_early_flood7": {
+        "estimate": 0.024532967032967114,
+        "ci_low": -0.08576870187984709,
+        "ci_high": 0.11866292891175542,
+        "n_pairs": 455,
+        "n_sites": 87
+      },
+      "E4_pre3_flood3": {
+        "estimate": 0.055384615384615456,
+        "ci_low": -0.059974937204491624,
+        "ci_high": 0.14513626623047274,
+        "n_pairs": 455,
+        "n_sites": 87
+      },
+      "E5_pre3_flood14": {
+        "estimate": 0.09784144427001577,
+        "ci_low": 0.0003717264770617902,
+        "ci_high": 0.19380721295696607,
+        "n_pairs": 455,
+        "n_sites": 87
+      }
+    },
+    "common_n_pairs": 455
+  },
+  "spatial": {
+    "hourly_minimum_huc4": {
+      "estimated": true,
+      "estimate": -0.2297812320092113,
+      "ci_low": -0.39883746476730814,
+      "ci_high": -0.07804585133189344,
+      "n_blocks": 44,
+      "n_pairs": 579,
+      "n_sites": 98
+    },
+    "cropland_huc4": {
+      "estimated": true,
+      "estimate": 3.5011725245352516,
+      "ci_low": 1.199571082529704,
+      "ci_high": 5.924538617499137,
+      "n_blocks": 45,
+      "n": 3370,
+      "n_sites": 133
+    },
+    "gap_huc4": {
+      "estimated": true,
+      "estimate": -0.04961077176676315,
+      "ci_low": -0.09023719305033322,
+      "ci_high": -0.011624261684454289,
+      "n_blocks": 45,
+      "n_pairs": 586
+    }
+  },
+  "memory": {
+    "n_pairs": 586,
+    "n_sites": 99,
+    "terms": {
+      "gap_c": {
+        "coefficient": -0.046624630404603414,
+        "ci_low": -0.08912430896650483,
+        "ci_high": -0.006313008460009331
+      },
+      "drought_c": {
+        "coefficient": 0.045254064402658514,
+        "ci_low": 0.0025088907260157607,
+        "ci_high": 0.10318490546024793
+      },
+      "deficit_c": {
+        "coefficient": 0.08397174942686525,
+        "ci_low": -0.7754993030520554,
+        "ci_high": 0.9786859579231028
+      },
+      "peak_diff": {
+        "coefficient": 25.001202825121045,
+        "ci_low": -1.1893947022470384,
+        "ci_high": 55.068965933032715
+      }
+    },
+    "vif": {
+      "gap_c": 1.0087840065784957,
+      "drought_c": 1.2966613660974144,
+      "deficit_c": 1.298953707122334,
+      "peak_diff": 1.0109517090224631
+    }
+  },
+  "duration": {
+    "estimated": true,
+    "rule": "A missing hour ends a consecutive run. Hours are offsets from the flood anchor in the timestamp stored by NWIS. A daylight-saving gap therefore breaks a run, and a repeated clock hour is kept once.",
+    "n_pairs": 579,
+    "n_sites": 98,
+    "p05_diff": {
+      "estimate": -0.15844502014968337,
+      "ci_low": -0.3008857060185185,
+      "ci_high": -0.00682927315005768,
+      "n_pairs": 579,
+      "n_sites": 98
+    },
+    "hours_diff": {
+      "estimate": 0.7340241796200345,
+      "ci_low": -3.100185093197086,
+      "ci_high": 3.33957386408628,
+      "n_pairs": 579,
+      "n_sites": 98
+    },
+    "run_diff": {
+      "estimate": 1.1364421416234887,
+      "ci_low": -0.273779357867428,
+      "ci_high": 2.5465203634085203,
+      "n_pairs": 579,
+      "n_sites": 98
+    },
+    "p05_80": {
+      "estimate": -0.14237682428488033,
+      "ci_low": -0.2810474777542928,
+      "ci_high": 0.0028621621423545276,
+      "n_pairs": 571,
+      "n_sites": 97
+    },
+    "hours_80": {
+      "estimate": 0.5306479859894921,
+      "ci_low": -3.056737704417019,
+      "ci_high": 3.036711938296444,
+      "n_pairs": 571,
+      "n_sites": 97
+    },
+    "run_80": {
+      "estimate": 0.9859894921190894,
+      "ci_low": -0.402585236803847,
+      "ci_high": 2.4914355400696864,
+      "n_pairs": 571,
+      "n_sites": 97
+    },
+    "p05_common": {
+      "estimate": -0.1490552677029361,
+      "ci_low": -0.28681397526450575,
+      "ci_high": -0.011061987482209937,
+      "n_pairs": 579,
+      "n_sites": 98
+    },
+    "hours_common": {
+      "estimate": 0.614853195164076,
+      "ci_low": -2.7412302053093263,
+      "ci_high": 3.2284740322093883,
+      "n_pairs": 579,
+      "n_sites": 98
+    },
+    "run_common": {
+      "estimate": 1.0587219343696028,
+      "ci_low": -0.3737969285579336,
+      "ci_high": 2.5341252525944444,
+      "n_pairs": 579,
+      "n_sites": 98
+    }
+  },
+  "soil_hierarchy": {
+    "n": 3370,
+    "n_sites": 102,
+    "terms": {
+      "crop_frac": {
+        "coefficient": -9.60428669385062,
+        "ci_low": -132.69117014322356,
+        "ci_high": 74.61561935410339
+      },
+      "ante": {
+        "coefficient": -0.20745451459827366,
+        "ci_low": -0.4623546525642247,
+        "ci_high": 0.06366101924949864
+      },
+      "W_crop_frac": {
+        "coefficient": 3.2651613310933665,
+        "ci_low": 0.924442952375818,
+        "ci_high": 5.657190144203446
+      },
+      "W_soil": {
+        "coefficient": 0.26971560188676313,
+        "ci_low": -0.2712261381677978,
+        "ci_high": 0.7514536230610425
+      },
+      "crop_soil": {
+        "coefficient": -0.2673727430192719,
+        "ci_low": -2.030095081736669,
+        "ci_high": 1.1056807841537861
+      },
+      "W_crop_soil": {
+        "coefficient": -3.304131511135015,
+        "ci_low": -8.144589749199833,
+        "ci_high": 2.15770542612679
+      }
+    }
+  },
+  "catalog": {
+    "n": 134,
+    "shortest_inclusive_days": 3084
+  },
+  "states": {
+    "RI": {
+      "state": "RI",
+      "status": 200,
+      "n_sites_in_catalog_response": 63,
+      "n_passing_catalog_screen": 0,
+      "passing_sites": [],
+      "note": "This is the catalog period-of-record screen only. The ten-water-year discharge baseline was not recomputed, and no site was added to the locked sample."
+    },
+    "VT": {
+      "state": "VT",
+      "status": 200,
+      "n_sites_in_catalog_response": 114,
+      "n_passing_catalog_screen": 0,
+      "passing_sites": [],
+      "note": "This is the catalog period-of-record screen only. The ten-water-year discharge baseline was not recomputed, and no site was added to the locked sample."
+    },
+    "added_to_locked_sample": false
+  }
+}

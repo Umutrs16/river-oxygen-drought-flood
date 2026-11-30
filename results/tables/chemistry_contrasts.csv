@@ -1,0 +1,9 @@
+analyte,unit,n_samples_in_modal_unit,estimate,ci_low,ci_high,n_pairs,n_sites
+Phosphorus,mg/l as P,11912,0.0492982456140351,-0.07901446759259259,0.312118173076923,19,10
+Nitrate,mg/l as N,7278,-0.007894736842105224,-0.17050471602434072,0.33513499999999996,19,10
+Inorganic nitrogen (nitrate and nitrite),mg/l as N,6900,-0.034661764705882316,-0.19747395833333328,0.34766875,17,8
+Turbidity,FNU,6177,-17.90462962962963,-78.03248551693406,111.59090740740736,18,9
+Organic carbon (Dissolved),mg/l,1253,,,,0,0
+Organic carbon (Total),mg/l,679,,,,2,2
+Organic carbon (Suspended),mg/l,437,,,,0,0
+Organic carbon (Bed Sediment),%,7,,,,0,0

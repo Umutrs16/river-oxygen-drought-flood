@@ -1,0 +1,415 @@
+{
+  "gages2": {
+    "coverage": {
+      "source": "GAGES-II basin characteristics, Falcone 2011, doi:10.5066/P96CPHOT",
+      "storage_variable": "STOR_NID_2009, megaliters per square kilometer",
+      "n_analysis_stations": 133,
+      "n_joined_stations": 121
+    },
+    "models": {
+      "disturbance": {
+        "coefficients": {
+          "W": 0.14492593983617674,
+          "q_peak_pct": 15.70614790388937,
+          "flood_days": 0.024259601961564774,
+          "tw_event": 0.40975126104601034,
+          "sin_doy": 1.011389108007606,
+          "cos_doy": 3.9234919173941822,
+          "year_c": 0.015678762603926744,
+          "W_disturb": 0.023135655747666097
+        },
+        "ci": {
+          "W": [
+            -0.830591279390409,
+            1.0629025169402164
+          ],
+          "q_peak_pct": [
+            6.917246399126962,
+            25.208882825505718
+          ],
+          "flood_days": [
+            -0.0031473289901781556,
+            0.05915897765000528
+          ],
+          "tw_event": [
+            0.19654608113552713,
+            0.6187887485981005
+          ],
+          "sin_doy": [
+            0.08553453297600007,
+            1.799463537113973
+          ],
+          "cos_doy": [
+            1.8181377397457286,
+            5.737819496310072
+          ],
+          "year_c": [
+            -0.046007785038136025,
+            0.07430830021783272
+          ],
+          "W_disturb": [
+            -0.023174085655271775,
+            0.07180893638148966
+          ]
+        },
+        "p": {
+          "W": 0.818,
+          "q_peak_pct": 0.0,
+          "flood_days": 0.086,
+          "tw_event": 0.0,
+          "sin_doy": 0.026,
+          "cos_doy": 0.0,
+          "year_c": 0.606,
+          "W_disturb": 0.318
+        },
+        "n": 3648,
+        "n_sites": 105
+      },
+      "storage": {
+        "coefficients": {
+          "W": 0.5676780551470016,
+          "q_peak_pct": 15.815207276378459,
+          "flood_days": 0.02452018386648891,
+          "tw_event": 0.4088819125673998,
+          "sin_doy": 1.0064229187874338,
+          "cos_doy": 3.9162516577153714,
+          "year_c": 0.015007288871562835,
+          "W_log_storage": 0.017847608335014656
+        },
+        "ci": {
+          "W": [
+            -0.023719362044552238,
+            1.1634215513717043
+          ],
+          "q_peak_pct": [
+            6.617794304843879,
+            25.679870133832246
+          ],
+          "flood_days": [
+            -0.004646888304836866,
+            0.06458996725214895
+          ],
+          "tw_event": [
+            0.17667766067295984,
+            0.642882697087374
+          ],
+          "sin_doy": [
+            0.059831834440107375,
+            1.7676815475513379
+          ],
+          "cos_doy": [
+            1.7558422249005632,
+            5.841037365913813
+          ],
+          "year_c": [
+            -0.0453071670162532,
+            0.07649354478768555
+          ],
+          "W_log_storage": [
+            -0.1418656580251998,
+            0.18263818759160516
+          ]
+        },
+        "p": {
+          "W": 0.062,
+          "q_peak_pct": 0.0,
+          "flood_days": 0.102,
+          "tw_event": 0.0,
+          "sin_doy": 0.038,
+          "cos_doy": 0.0,
+          "year_c": 0.64,
+          "W_log_storage": 0.826
+        },
+        "n": 3648,
+        "n_sites": 105
+      },
+      "nonreference": {
+        "coefficients": {
+          "W": 1.517493554650099,
+          "q_peak_pct": 15.965762849117674,
+          "flood_days": 0.02485992416698973,
+          "tw_event": 0.40930060084102926,
+          "sin_doy": 1.0078573762353586,
+          "cos_doy": 3.9216790788692544,
+          "year_c": 0.014071549658145952,
+          "W_nonreference": -0.9339933524779448
+        },
+        "ci": {
+          "W": [
+            0.34105932875826955,
+            3.2232164000206285
+          ],
+          "q_peak_pct": [
+            6.567272597419037,
+            25.21051103192733
+          ],
+          "flood_days": [
+            -0.0033396466742842026,
+            0.06364012357783727
+          ],
+          "tw_event": [
+            0.15957721344443687,
+            0.6347562741566234
+          ],
+          "sin_doy": [
+            0.010063786163994727,
+            1.7868845363040573
+          ],
+          "cos_doy": [
+            1.6377653579291394,
+            5.804387942705302
+          ],
+          "year_c": [
+            -0.04973757065241061,
+            0.07961940714925995
+          ],
+          "W_nonreference": [
+            -2.651954048960883,
+            0.26223735699867123
+          ]
+        },
+        "p": {
+          "W": 0.002,
+          "q_peak_pct": 0.0,
+          "flood_days": 0.082,
+          "tw_event": 0.002,
+          "sin_doy": 0.046,
+          "cos_doy": 0.002,
+          "year_c": 0.708,
+          "W_nonreference": 0.19
+        },
+        "n": 3648,
+        "n_sites": 105
+      }
+    }
+  },
+  "crop_influence": {
+    "full_coefficient": 3.5011725245352516,
+    "n_stations": 102,
+    "leave_one_out_min": 2.772046512374975,
+    "leave_one_out_max": 3.9273060613291864,
+    "dropped_stations": [
+      "01484525",
+      "03228300",
+      "05517500",
+      "04101500",
+      "04176500"
+    ],
+    "without_five_largest_shifts": {
+      "coefficient": 3.1836716503121583,
+      "ci": [
+        1.4233669764116308,
+        4.846544600891937
+      ],
+      "n": 3234,
+      "n_sites": 97
+    }
+  },
+  "regions": [
+    {
+      "region": "HUC 02",
+      "n_pairs": 118,
+      "n_sites": 14,
+      "estimate": -0.15550847457627098,
+      "ci_low": -1.4223447613268612,
+      "ci_high": 1.544201773629806
+    },
+    {
+      "region": "HUC 03",
+      "n_pairs": 152,
+      "n_sites": 18,
+      "estimate": 0.7865131578947363,
+      "ci_low": 0.19841260551305648,
+      "ci_high": 1.6724960104453783
+    },
+    {
+      "region": "HUC 04",
+      "n_pairs": 72,
+      "n_sites": 14,
+      "estimate": 0.05069444444444482,
+      "ci_low": -0.8332692307692302,
+      "ci_high": 1.1311401764095461
+    },
+    {
+      "region": "HUC 05",
+      "n_pairs": 102,
+      "n_sites": 23,
+      "estimate": -0.6823529411764707,
+      "ci_low": -2.3027971226021684,
+      "ci_high": 0.9028796791443849
+    },
+    {
+      "region": "HUC 06",
+      "n_pairs": 7,
+      "n_sites": 1,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN
+    },
+    {
+      "region": "HUC 07",
+      "n_pairs": 2,
+      "n_sites": 2,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN
+    },
+    {
+      "region": "HUC 10",
+      "n_pairs": 13,
+      "n_sites": 4,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN
+    },
+    {
+      "region": "HUC 11",
+      "n_pairs": 18,
+      "n_sites": 6,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN
+    },
+    {
+      "region": "HUC 12",
+      "n_pairs": 67,
+      "n_sites": 11,
+      "estimate": 2.397014925373134,
+      "ci_low": 1.2073392142142136,
+      "ci_high": 4.521222251585624
+    },
+    {
+      "region": "HUC 15",
+      "n_pairs": 13,
+      "n_sites": 1,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN
+    },
+    {
+      "region": "HUC 17",
+      "n_pairs": 21,
+      "n_sites": 4,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN
+    },
+    {
+      "region": "HUC 18",
+      "n_pairs": 1,
+      "n_sites": 1,
+      "estimate": NaN,
+      "ci_low": NaN,
+      "ci_high": NaN
+    },
+    {
+      "region": "Regions 02-05",
+      "n_pairs": 444,
+      "n_sites": 69,
+      "estimate": 0.07939189189189183,
+      "ci_low": -0.5706864694506646,
+      "ci_high": 0.7395751549027254
+    },
+    {
+      "region": "Other regions",
+      "n_pairs": 142,
+      "n_sites": 30,
+      "estimate": 1.2774647887323947,
+      "ci_low": 0.5643537988923504,
+      "ci_high": 2.1449152645399723
+    }
+  ],
+  "chemistry": {
+    "n_result_rows": 34643,
+    "sentence": "Phosphorus (mg/l as P) differed by 0.049 mg/l as P (95% CI -0.079 to 0.312; pairs = 19, stations = 10). Nitrate (mg/l as N) differed by -0.008 mg/l as N (95% CI -0.171 to 0.335; pairs = 19, stations = 10). Inorganic nitrogen (nitrate and nitrite) (mg/l as N) differed by -0.035 mg/l as N (95% CI -0.197 to 0.348; pairs = 17, stations = 8). Turbidity (FNU) differed by -17.905 FNU (95% CI -78.032 to 111.591; pairs = 18, stations = 9). Organic carbon (Total) (mg/l) had samples in both windows for 2 pairs at 2 stations, so no interval is reported. No paired window was available for Organic carbon (Dissolved), Organic carbon (Suspended), Organic carbon (Bed Sediment).",
+    "analytes": [
+      {
+        "analyte": "Phosphorus",
+        "unit": "mg/l as P",
+        "n_samples_in_modal_unit": 11912,
+        "estimate": 0.0492982456140351,
+        "ci_low": -0.07901446759259259,
+        "ci_high": 0.312118173076923,
+        "n_pairs": 19,
+        "n_sites": 10
+      },
+      {
+        "analyte": "Nitrate",
+        "unit": "mg/l as N",
+        "n_samples_in_modal_unit": 7278,
+        "estimate": -0.007894736842105224,
+        "ci_low": -0.17050471602434072,
+        "ci_high": 0.33513499999999996,
+        "n_pairs": 19,
+        "n_sites": 10
+      },
+      {
+        "analyte": "Inorganic nitrogen (nitrate and nitrite)",
+        "unit": "mg/l as N",
+        "n_samples_in_modal_unit": 6900,
+        "estimate": -0.034661764705882316,
+        "ci_low": -0.19747395833333328,
+        "ci_high": 0.34766875,
+        "n_pairs": 17,
+        "n_sites": 8
+      },
+      {
+        "analyte": "Turbidity",
+        "unit": "FNU",
+        "n_samples_in_modal_unit": 6177,
+        "estimate": -17.90462962962963,
+        "ci_low": -78.03248551693406,
+        "ci_high": 111.59090740740736,
+        "n_pairs": 18,
+        "n_sites": 9
+      },
+      {
+        "analyte": "Organic carbon (Dissolved)",
+        "unit": "mg/l",
+        "n_samples_in_modal_unit": 1253,
+        "n_pairs": 0,
+        "n_sites": 0
+      },
+      {
+        "analyte": "Organic carbon (Total)",
+        "unit": "mg/l",
+        "n_samples_in_modal_unit": 679,
+        "n_pairs": 2,
+        "n_sites": 2
+      },
+      {
+        "analyte": "Organic carbon (Suspended)",
+        "unit": "mg/l",
+        "n_samples_in_modal_unit": 437,
+        "n_pairs": 0,
+        "n_sites": 0
+      },
+      {
+        "analyte": "Organic carbon (Bed Sediment)",
+        "unit": "%",
+        "n_samples_in_modal_unit": 7,
+        "n_pairs": 0,
+        "n_sites": 0
+      }
+    ]
+  },
+  "hourly": {
+    "estimate": -0.24243986254295527,
+    "ci_low": -0.4005300736848118,
+    "ci_high": -0.08158563599521045,
+    "n_pairs": 582,
+    "n_sites": 98,
+    "n_window_files": 1045,
+    "sentence": "The paired difference in the minimum approved instantaneous dissolved oxygen was -0.242 mg/L (95% CI -0.401 to -0.082; pairs = 582, stations = 98)."
+  },
+  "soil": {
+    "coefficient": -5.218566011378993,
+    "ci": [
+      -10.577495744529992,
+      -0.4284520966397762
+    ],
+    "n": 3370,
+    "n_sites": 102,
+    "sentence": "The within-station interaction with antecedent ERA5-Land soil moisture, a 30-day mean of 0\u20137 cm volumetric water ending the day before the anchor, was -5.219 mg d/L per m3/m3 (95% CI -10.577 to -0.428; n = 3370, stations = 102). The interval excludes zero. It does not replace the locked contrast. Soil moisture was not a matching covariate."
+  }
+}

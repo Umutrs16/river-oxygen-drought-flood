@@ -1,0 +1,129 @@
+{
+  "n_baseline_stations": 134,
+  "n_do_valid_days_below_2920": 28,
+  "fraction_do_valid_days_below_2920": 0.208955223880597,
+  "screening_rule": "The 8-year rule is the overlap of the catalog begin and end dates with 2010-2025, not a requirement of 2920 valid observation days.",
+  "control_reuse": {
+    "n_pairs": 586,
+    "n_unique_controls": 467,
+    "max_reuse": 6,
+    "pairs_per_control_median": 1.0
+  },
+  "coverage_sensitivity": [
+    {
+      "n_pairs": 512,
+      "n_sites": 81,
+      "n_unique_controls": 419,
+      "estimate": 0.5194335937499999,
+      "ci_low": 0.051772031180893144,
+      "ci_high": 1.0069645003128525,
+      "p": 0.02,
+      "joint_fraction_min": 0.5,
+      "n_stations_eligible": 100
+    },
+    {
+      "n_pairs": 334,
+      "n_sites": 45,
+      "n_unique_controls": 267,
+      "estimate": 0.6883233532934131,
+      "ci_low": 0.23053135861469712,
+      "ci_high": 1.2089940963750436,
+      "p": 0.008,
+      "joint_fraction_min": 0.7,
+      "n_stations_eligible": 54
+    },
+    {
+      "n_pairs": 273,
+      "n_sites": 33,
+      "n_unique_controls": 217,
+      "estimate": 0.3516483516483517,
+      "ci_low": -0.32791199805371246,
+      "ci_high": 1.1786244541484714,
+      "p": 0.328,
+      "joint_fraction_min": 0.8,
+      "n_stations_eligible": 36
+    }
+  ],
+  "ipw": {
+    "estimated": true,
+    "estimand": "unmatched inverse-probability-weighted difference in B7, weighting by the probability that the 7-day oxygen window is observed",
+    "estimate": 0.24381976404145655,
+    "ci_low": -0.1681828283414743,
+    "ci_high": 0.6933562124921026,
+    "n_events": 6125,
+    "n_observed": 3987,
+    "n_sites": 133
+  },
+  "closure": {
+    "n_events": 4803,
+    "median_abs_daily_closure": 4.0196021114776874e-16,
+    "mean_daily_minus_event_solubility": 0.00043822976189475805,
+    "mean_daily_minus_event_saturation_ratio": -0.000438229761894754
+  },
+  "twostage": {
+    "DtF": {
+      "n": 203,
+      "fraction_no_excursion": 0.6535836177474402,
+      "n_sites": 67,
+      "day0_fraction": 0.0,
+      "recovery_probability": 0.9403190820815343,
+      "recovery_ci": [
+        0.897871352221,
+        0.9846039844152795
+      ],
+      "rmst": 3.7013724178475136,
+      "rmst_ci": [
+        2.9742424242424255,
+        4.41896106618539
+      ]
+    },
+    "control": {
+      "n": 145,
+      "fraction_no_excursion": 0.6895074946466809,
+      "n_sites": 57,
+      "day0_fraction": 0.0,
+      "recovery_probability": 0.9629459344401873,
+      "recovery_ci": [
+        0.925736936616881,
+        1.0
+      ],
+      "rmst": 3.2267177522349932,
+      "rmst_ci": [
+        2.5863437759049464,
+        3.992874597207304
+      ]
+    }
+  },
+  "spline": {
+    "estimated": true,
+    "n_pairs": 586,
+    "n_sites": 99,
+    "method": "cubic regression spline with station-cluster bootstrap; not a mgcv GAMM",
+    "gap_at_short": 0.15307462662131588,
+    "gap_at_long": -0.23831822287727267,
+    "gap_short_ci": [
+      -1.3068229724178166,
+      1.3961076139686732
+    ],
+    "gap_long_ci": [
+      -1.1566998206983243,
+      0.6839921327971937
+    ]
+  },
+  "rmst_corrected": {
+    "DtF": {
+      "rmst": 1.2902113274561746,
+      "ci_low": 0.9131566028453365,
+      "ci_high": 1.684719895538825,
+      "day0_recovered": 410,
+      "day0_at_risk": 583
+    },
+    "control": {
+      "rmst": 1.1764601722480432,
+      "ci_low": 0.7277186535495107,
+      "ci_high": 1.7373272050391058,
+      "day0_recovered": 414,
+      "day0_at_risk": 586
+    }
+  }
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.earthengine/
+credentials*
+data/raw/
+results/logs/
+*.docx

@@ -1,0 +1,33 @@
+{
+  "depth": 6,
+  "full_validation_mae": 0.4599815905094147,
+  "reduced_validation_mae": 0.462719202041626,
+  "full_test_mae": 0.4915012717247009,
+  "reduced_test_mae": 0.49846214056015015,
+  "full_event": {
+    "n_events": 767,
+    "b7_mae": 1.66815297701135,
+    "min_do_mae": 0.47743257586850335,
+    "b7_mae_DtF": 1.4624216962106449,
+    "n_DtF": 194,
+    "b7_mae_control": 1.737807197736196,
+    "n_control": 573
+  },
+  "reduced_event": {
+    "n_events": 767,
+    "b7_mae": 1.6660497309914466,
+    "min_do_mae": 0.47568906427906266,
+    "b7_mae_DtF": 1.4690196843491385,
+    "n_DtF": 194,
+    "b7_mae_control": 1.7327579841303782,
+    "n_control": 573
+  },
+  "removed_columns": "low-flow fraction, days since low flow, and 7- and 30-day discharge means, in both the dynamic and event blocks",
+  "minimum_error_eos_minus_xgboost": {
+    "estimate": -0.022930241392675247,
+    "ci_low": -0.06529771485588508,
+    "ci_high": 0.016107873674615136,
+    "n_events": 767,
+    "n_sites": 93
+  }
+}

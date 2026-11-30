@@ -1,0 +1,62 @@
+{
+  "site_doy_median": {
+    "n_events": 767,
+    "b7_mae": 2.7680573706016083,
+    "min_do_mae": 0.7845502036685583,
+    "b7_mae_DtF": 2.3115979047165705,
+    "n_DtF": 194,
+    "b7_mae_control": 2.9226003660321442,
+    "n_control": 573
+  },
+  "solubility_climatology": {
+    "n_events": 767,
+    "b7_mae": 2.2872401320164095,
+    "min_do_mae": 0.6446187500061352,
+    "b7_mae_DtF": 2.0460497723787108,
+    "n_DtF": 194,
+    "b7_mae_control": 2.368899695314339,
+    "n_control": 573
+  },
+  "xgboost": {
+    "n_events": 767,
+    "b7_mae": 1.66815297701135,
+    "min_do_mae": 0.47743257586850335,
+    "b7_mae_DtF": 1.4624216962106449,
+    "n_DtF": 194,
+    "b7_mae_control": 1.737807197736196,
+    "n_control": 573
+  },
+  "random_forest": {
+    "n_events": 767,
+    "b7_mae": 1.8914093106660632,
+    "min_do_mae": 0.5396050283135542,
+    "b7_mae_DtF": 1.7070612656444937,
+    "n_DtF": 194,
+    "b7_mae_control": 1.953823832017171,
+    "n_control": 573
+  },
+  "eos_net": {
+    "n_events": 767,
+    "b7_mae": 1.6869567444963278,
+    "min_do_mae": 0.4545023344758281,
+    "b7_mae_DtF": 1.4946759735186077,
+    "n_DtF": 194,
+    "b7_mae_control": 1.7520570404294482,
+    "n_control": 573
+  },
+  "xgboost_depth": 6,
+  "xgboost_val_mae": 0.4599815905094147,
+  "note": "Event-window scores use each model's own complete 7-day predictions in 2022-2025. Daily MAE is not recomputed here.",
+  "saturation_ratio_xgboost": {
+    "n_events": 767,
+    "b7_mae": 1.796058234033967,
+    "min_do_mae": 0.5019942976763921,
+    "b7_mae_DtF": 1.5818913580904659,
+    "n_DtF": 194,
+    "b7_mae_control": 1.8685684852260076,
+    "n_control": 573,
+    "daily_mae": 0.5204148654935218,
+    "depth": 6,
+    "validation_ratio_mae": 0.05130133405327797
+  }
+}

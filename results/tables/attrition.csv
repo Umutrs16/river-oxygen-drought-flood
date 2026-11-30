@@ -1,0 +1,9 @@
+step,n
+Drought-to-flood events,1211
+Dissolved oxygen complete for 7 days,734
+Matching covariates complete,731
+Matched to a comparison flood,586
+Reason: matched,586
+Reason: missing_event_window_oxygen,477
+Reason: no_control_within_caliper,145
+Reason: missing_matching_covariate,3

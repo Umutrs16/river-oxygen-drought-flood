@@ -13,7 +13,7 @@ Derived tables are included:
 - `data/processed/events.parquet` — drought-to-flood and comparison-flood events.
 - `data/processed/matched_pairs.parquet` — within-station matched pairs.
 - `data/processed/model_daily.parquet` — daily model inputs.
-- `data/processed/basin_year.parquet`, `basin_day_climate.parquet`, `basin_soil_moisture.parquet` — catchment attributes used in the regressions.
+- `data/processed/basin_year.parquet`, `basin_day_climate.parquet`, `basin_soil_moisture.parquet` — catchment attributes used in the regressions. Tables larger than the upload limit are stored as consecutive `.part00` files and joined by `src/restore_split_tables.py`.
 - `results/tables/` — estimates reported by the analysis.
 
 Daily discharge (parameter 00060), dissolved oxygen (00300), and water temperature (00010) are U.S. Geological Survey National Water Information System daily values. Basin polygons come from the Network Linked Data Index. Land cover is the USGS NLCD epoch nearest to, and not after, the year before each event. Daily climate is Daymet V4. GAGES-II attributes are the 2011 USGS workbook, doi:10.5066/P96CPHOT. Raw service responses are not redistributed here; `src/usgs_download.py` retrieves them.
@@ -31,6 +31,7 @@ pip install -r requirements.txt
 Run commands from the repository root.
 
 ```bash
+python src/restore_split_tables.py
 python -m pytest tests
 python src/run_pipeline.py --stage stats
 ```

@@ -1,0 +1,432 @@
+{
+  "recovery": {
+    "weighting": "Each matched pair contributes one drought-to-flood row and one comparison row, so a reused comparison flood is counted once per pair.",
+    "n_pair_rows": 1172,
+    "n_complete_pairs": 586,
+    "dtf_windows": 586,
+    "control_windows": 586,
+    "dtf_unique_events": 586,
+    "control_unique_events": 467,
+    "dtf_excursions": 203,
+    "control_excursions": 189,
+    "dtf_no_excursion_fraction": 0.6535836177474402,
+    "control_no_excursion_fraction": 0.6774744027303754,
+    "excursion_risk_difference": {
+      "estimate": 0.023890784982935155,
+      "ci_low": -0.03880465674494584,
+      "ci_high": 0.09108131332143966,
+      "n_pairs": 586,
+      "n_sites": 99
+    },
+    "rmst_difference": {
+      "estimate": 0.3981703026037997,
+      "ci_low": -0.8102004067130744,
+      "ci_high": 1.4792018529753244,
+      "n_dtf": 203,
+      "n_control": 189
+    },
+    "next_event_censor_rows": 28,
+    "note": "The earlier 145 comparison excursions used each comparison flood once. That unique-event count is not the matched-pair weight."
+  },
+  "flood_increment": {
+    "pre": {
+      "estimate": -0.20132743362831865,
+      "ci_low": -0.3157695257551231,
+      "ci_high": -0.08247647592626997,
+      "n_pairs": 565,
+      "n_sites": 96
+    },
+    "flood": {
+      "estimate": -0.09374209860935523,
+      "ci_low": -0.20781073304978737,
+      "ci_high": 0.003286279030768565,
+      "n_pairs": 565,
+      "n_sites": 96
+    },
+    "increment": {
+      "estimate": 0.10758533501896339,
+      "ci_low": 0.018559543582254447,
+      "ci_high": 0.19408137564549952,
+      "n_pairs": 565,
+      "n_sites": 96
+    },
+    "definition": "pre is the mean anomaly on days -3 to -1; flood is the mean on days 0 to 6; increment subtracts pre from flood. The reported values are drought-to-flood minus the paired comparison flood."
+  },
+  "spatial": {
+    "huc2_block": {
+      "n_blocks": 12,
+      "estimate": 0.3697098976109215,
+      "ci_low": -0.27617761501684,
+      "ci_high": 1.0371791011486555
+    },
+    "huc4_block": {
+      "estimated": true,
+      "n_blocks": 45,
+      "estimate": 0.3697098976109215,
+      "ci_low": -0.10516198496021344,
+      "ci_high": 0.8506527960920642
+    },
+    "leave_one_huc2": [
+      {
+        "left_out": "02",
+        "n_pairs_removed": 118,
+        "estimate": 0.502136752136752,
+        "n_pairs": 468,
+        "n_sites": 85
+      },
+      {
+        "left_out": "03",
+        "n_pairs_removed": 152,
+        "estimate": 0.22373271889400934,
+        "n_pairs": 434,
+        "n_sites": 81
+      },
+      {
+        "left_out": "04",
+        "n_pairs_removed": 72,
+        "estimate": 0.414396887159533,
+        "n_pairs": 514,
+        "n_sites": 85
+      },
+      {
+        "left_out": "05",
+        "n_pairs_removed": 102,
+        "estimate": 0.5914256198347106,
+        "n_pairs": 484,
+        "n_sites": 76
+      },
+      {
+        "left_out": "12",
+        "n_pairs_removed": 67,
+        "estimate": 0.10799614643545273,
+        "n_pairs": 519,
+        "n_sites": 88
+      }
+    ],
+    "region_equal_mean": 0.4792722223919147,
+    "n_regions_in_equal_mean": 5,
+    "crop_full": 3.5011725245352516,
+    "crop_leave_one_huc2": [
+      {
+        "left_out": "02",
+        "coefficient": 2.9786986645631934
+      },
+      {
+        "left_out": "03",
+        "coefficient": 3.2629936225889846
+      },
+      {
+        "left_out": "04",
+        "coefficient": 3.9183421060717647
+      },
+      {
+        "left_out": "05",
+        "coefficient": 4.54784750160627
+      },
+      {
+        "left_out": "06",
+        "coefficient": 3.457789874538584
+      },
+      {
+        "left_out": "07",
+        "coefficient": 2.6181258057977144
+      },
+      {
+        "left_out": "10",
+        "coefficient": 3.5413126442262386
+      },
+      {
+        "left_out": "11",
+        "coefficient": 3.657651803684893
+      },
+      {
+        "left_out": "12",
+        "coefficient": 3.9433180654422997
+      },
+      {
+        "left_out": "15",
+        "coefficient": 3.5154144095192907
+      },
+      {
+        "left_out": "17",
+        "coefficient": 3.2544591089382924
+      },
+      {
+        "left_out": "18",
+        "coefficient": 3.5402446712891926
+      }
+    ]
+  },
+  "instantaneous": {
+    "estimated": true,
+    "n_pairs_with_hourly": 579,
+    "n_sites": 98,
+    "min_diff": {
+      "estimate": -0.22978123200921127,
+      "ci_low": -0.38142479590932293,
+      "ci_high": -0.08849177643080487,
+      "n_pairs": 579,
+      "n_sites": 98
+    },
+    "p05_diff": {
+      "estimate": -0.15844502014968337,
+      "ci_low": -0.29494685752164124,
+      "ci_high": -0.004073894651108677,
+      "n_pairs": 579,
+      "n_sites": 98
+    },
+    "hours_below_diff": {
+      "estimate": 0.7340241796200345,
+      "ci_low": -2.8049788292972813,
+      "ci_high": 3.4052053397099793,
+      "n_pairs": 579,
+      "n_sites": 98
+    },
+    "run_diff": {
+      "estimate": 1.2884283246977548,
+      "ci_low": -0.18966485507246372,
+      "ci_high": 2.783530984409298,
+      "n_pairs": 579,
+      "n_sites": 98
+    },
+    "both_80": {
+      "estimate": -0.21461179217746645,
+      "ci_low": -0.3616814213472011,
+      "ci_high": -0.05644197749172604,
+      "n_pairs": 571,
+      "n_sites": 97
+    },
+    "common_hours": {
+      "estimate": -0.2203252734599885,
+      "ci_low": -0.3685873470915852,
+      "ci_high": -0.07747639944354477,
+      "n_pairs": 579,
+      "n_sites": 98
+    }
+  },
+  "antecedent": {
+    "estimated": true,
+    "models": {
+      "soil_anomaly": {
+        "coefficients": {
+          "W": 0.5827432198430916,
+          "q_peak_pct": 20.785979715212243,
+          "flood_days": 0.008608289510920877,
+          "tw_event": 0.3873534185971139,
+          "sin_doy": 0.9246395771547168,
+          "cos_doy": 3.684566409232065,
+          "year_c": -0.0023120766814053763,
+          "W_soil": -0.21942312115203305
+        },
+        "ci": {
+          "W": [
+            0.2931727141206549,
+            0.8876653860550654
+          ],
+          "q_peak_pct": [
+            11.781364080507334,
+            30.95487516746799
+          ],
+          "flood_days": [
+            -0.016524085656191734,
+            0.042521352806462374
+          ],
+          "tw_event": [
+            0.13777468553753425,
+            0.6254442977702358
+          ],
+          "sin_doy": [
+            -0.1022945093686298,
+            1.7929483162956559
+          ],
+          "cos_doy": [
+            1.423906760672516,
+            5.800800149613665
+          ],
+          "year_c": [
+            -0.06093249476866264,
+            0.0604182455830835
+          ],
+          "W_soil": [
+            -0.6548924633171878,
+            0.203795982192949
+          ]
+        },
+        "p": {
+          "W": 0.0,
+          "q_peak_pct": 0.0,
+          "flood_days": 0.456,
+          "tw_event": 0.0,
+          "sin_doy": 0.07,
+          "cos_doy": 0.0,
+          "year_c": 0.896,
+          "W_soil": 0.33
+        },
+        "n": 3370,
+        "n_sites": 102
+      },
+      "east": {
+        "coefficients": {
+          "W": 1.2550296394608753,
+          "q_peak_pct": 20.451002500581055,
+          "flood_days": 0.009433557910579076,
+          "tw_event": 0.38269149776448597,
+          "sin_doy": 0.9180833944084085,
+          "cos_doy": 3.645577962646758,
+          "year_c": -0.0038323006145889143,
+          "W_east": -0.8654934861232311
+        },
+        "ci": {
+          "W": [
+            0.5145938258314121,
+            2.0510123663449824
+          ],
+          "q_peak_pct": [
+            11.39431979695394,
+            30.344653314506267
+          ],
+          "flood_days": [
+            -0.015474490738701259,
+            0.04546018536286336
+          ],
+          "tw_event": [
+            0.1397131408917195,
+            0.6183633040410773
+          ],
+          "sin_doy": [
+            -0.07013773170149701,
+            1.7450107410616729
+          ],
+          "cos_doy": [
+            1.3599907035204517,
+            5.6986256093356635
+          ],
+          "year_c": [
+            -0.0647555563761096,
+            0.05482708145402494
+          ],
+          "W_east": [
+            -1.7691783570840633,
+            0.06542257164684706
+          ]
+        },
+        "p": {
+          "W": 0.002,
+          "q_peak_pct": 0.0,
+          "flood_days": 0.414,
+          "tw_event": 0.002,
+          "sin_doy": 0.072,
+          "cos_doy": 0.002,
+          "year_c": 0.87,
+          "W_east": 0.054
+        },
+        "n": 3370,
+        "n_sites": 102
+      },
+      "crop_and_soil": {
+        "coefficients": {
+          "W": 0.3546661904423841,
+          "q_peak_pct": 20.209742813999284,
+          "flood_days": 0.008613041354446582,
+          "tw_event": 0.3856900400169449,
+          "sin_doy": 0.9020167953984246,
+          "cos_doy": 3.6838786397883365,
+          "year_c": -0.0007675366149876725,
+          "W_crop_frac": 3.3803570001796004,
+          "W_soil": 0.06559152995957365,
+          "W_crop_soil": -3.5578224259454125
+        },
+        "ci": {
+          "W": [
+            0.052399308826111254,
+            0.6850727083898557
+          ],
+          "q_peak_pct": [
+            11.399816965325408,
+            30.751342945939903
+          ],
+          "flood_days": [
+            -0.016520039430060297,
+            0.04170609011194833
+          ],
+          "tw_event": [
+            0.15611645187376397,
+            0.6107036127518846
+          ],
+          "sin_doy": [
+            -0.041813855375546806,
+            1.6989569085397183
+          ],
+          "cos_doy": [
+            1.504699482944009,
+            5.648322855571973
+          ],
+          "year_c": [
+            -0.05979917334703314,
+            0.0618212791815154
+          ],
+          "W_crop_frac": [
+            1.0873966938792183,
+            6.696116958767024
+          ],
+          "W_soil": [
+            -0.3897103828024162,
+            0.5016080868823147
+          ],
+          "W_crop_soil": [
+            -8.595035573707975,
+            1.6056845944053928
+          ]
+        },
+        "p": {
+          "W": 0.022,
+          "q_peak_pct": 0.0,
+          "flood_days": 0.474,
+          "tw_event": 0.0,
+          "sin_doy": 0.058,
+          "cos_doy": 0.002,
+          "year_c": 0.974,
+          "W_crop_frac": 0.014,
+          "W_soil": 0.754,
+          "W_crop_soil": 0.164
+        },
+        "n": 3370,
+        "n_sites": 102
+      },
+      "crop_soil_correlation": 0.07586094120629792
+    },
+    "n_events_with_anomaly": 5576
+  },
+  "weighted_match": {
+    "estimate": 0.3624216406917582,
+    "ci_low": -0.1191286901698786,
+    "ci_high": 0.8821594036848197,
+    "n_pairs": 586,
+    "n_sites": 99,
+    "weight_min": 0.9070648263052912,
+    "weight_median": 1.0185550417946407,
+    "weight_max": 1.217305111080272,
+    "effective_n": 582.802829946328,
+    "probability_inputs": "standardized peak percentile, flood duration, log drainage area, month sine and cosine, and event type; probabilities clipped to 0.05-0.95 and stabilized by the mean observation rate",
+    "note": "Probabilities were fit once. The interval resamples stations and does not refit the probability model. This is not the locked unweighted match."
+  },
+  "spline_simultaneous": {
+    "estimated": true,
+    "critical_multiplier": 2.647945860305623,
+    "n_knots": 4,
+    "degree": 3,
+    "grid_points_above_zero_simultaneous": 0,
+    "simultaneous_interval_above_zero": null
+  },
+  "state_recheck": {
+    "RI": {
+      "status": 200,
+      "bytes": 8309
+    },
+    "VT": {
+      "status": 200,
+      "bytes": 14702
+    },
+    "added_to_locked_sample": false
+  }
+}
